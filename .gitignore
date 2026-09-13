@@ -11,3 +11,7 @@ go.work.sum
 *.db-*
 __pycache__/
 .slop/
+
+# Public SQLite module embeds; retain exact upstream dependency inputs.
+!vendor/modernc.org/sqlite/embed.db
+!vendor/modernc.org/sqlite/embed2.db
