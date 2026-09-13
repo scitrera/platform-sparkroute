@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 Scitrera LLC
+# SPDX-FileCopyrightText: 2026 Fox Engine Ltd.
+# SPDX-License-Identifier: AGPL-3.0-only
+
+.work/
+dist/
+.go-cache/
+go.work
+go.work.sum
+*.db
+*.db-*
+__pycache__/
+.slop/

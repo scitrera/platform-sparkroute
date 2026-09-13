@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Scitrera LLC
+# SPDX-FileCopyrightText: 2026 Fox Engine Ltd.
+# SPDX-License-Identifier: AGPL-3.0-only
+
+platform-sparkroute: 0.1.0
+go: 1.26.8

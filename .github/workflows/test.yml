@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 Scitrera LLC
+# SPDX-FileCopyrightText: 2026 Fox Engine Ltd.
+# SPDX-License-Identifier: AGPL-3.0-only
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    env:
+      GOWORK: "off"
+      GOPROXY: "off"
+      GOSUMDB: "off"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-go@v6
+        with:
+          go-version: '1.26.8'
+          cache: false
+      - run: python3 scripts/check-release.py
+      - run: go vet -mod=vendor ./...
+      - run: go test -mod=vendor -race -count=1 ./...
+      - run: CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=vendor -o /tmp/sparkroute-amd64 ./cmd/sparkroute
+      - run: CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -mod=vendor -o /tmp/sparkroute-arm64 ./cmd/sparkroute

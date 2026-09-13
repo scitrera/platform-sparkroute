@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Scitrera LLC
+# SPDX-FileCopyrightText: 2026 Fox Engine Ltd.
+# SPDX-License-Identifier: AGPL-3.0-only
+
+**
+!cmd
+!cmd/**
+!internal
+!internal/**
+!pkg
+!pkg/**
+!vendor
+!vendor/**
+!docs
+!docs/**
+!examples
+!examples/**
+!scripts
+!scripts/**
+!.github
+!.github/**
+!LICENSES
+!LICENSES/**
+!go.mod
+!go.sum
+!README.md
+!LICENSE
+!COPYRIGHT
+!NOTICE
+!CLA.md
+!CONTRIBUTING.md
+!SECURITY.md
+!THIRD_PARTY_NOTICES.md
+!THIRD_PARTY_LICENSES.txt
+!third-party-manifest.json
+!upstream-source.json
+!versions.yaml
+!Dockerfile
+!.dockerignore
+!.gitignore
+!REUSE.toml
+**/__pycache__
+**/*.pyc
+!vendor-hashes.json
