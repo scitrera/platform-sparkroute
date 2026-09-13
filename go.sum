@@ -50,8 +50,8 @@ github.com/scitrera/go-backpressure v0.1.1 h1:MhLWsg0qAVjF43/yQ6JHlrvT6sWpRIIPSu
 github.com/scitrera/go-backpressure v0.1.1/go.mod h1:2bK7pLzy0LE3BPQ029FflI06VvjHQNAevkS4pTUGYmQ=
 github.com/scitrera/go-llm v0.3.0 h1:3PKrYFpVDyVAeP7OP2a1XM0F3/BNMiLs+2/8yeHwSAM=
 github.com/scitrera/go-llm v0.3.0/go.mod h1:uZ+72GOxllpfYA2wWi/mZQZ/QyASuWBbE4uAnoYw0tI=
-github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399 h1:X+Zj1fRGRpAdgSkeB4w2GgfIndOg6gQGo7qFYxc1T1E=
-github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399/go.mod h1:5rBV393Vuu/X19X8YHM763Uj+YSGQizTXFQ9bvtxtuE=
+github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 h1:pLGV5vutsTFiZxYE6YBrGMDh8x/91qyDe7ixhHap0qU=
+github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6/go.mod h1:5rBV393Vuu/X19X8YHM763Uj+YSGQizTXFQ9bvtxtuE=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/testify v1.3.0/go.mod h1:M5WIy9Dh21IEIfnGCwXGc5bZfKNJtfHm1UVUgZn+9EI=
 github.com/stretchr/testify v1.7.0/go.mod h1:6Fq8oRcR53rry900zMqJjRRixrwX3KX962/h/Wwjteg=

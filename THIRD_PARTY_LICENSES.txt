@@ -1475,7 +1475,7 @@ Licensed under the Apache License, Version 2.0. See the LICENSE file.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399 — COPYRIGHT
+github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — COPYRIGHT
 ========================================================================
 
 SparkRoute
@@ -1488,7 +1488,7 @@ upstream work.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399 — LICENSE
+github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — LICENSE
 ========================================================================
 
 GNU AFFERO GENERAL PUBLIC LICENSE
@@ -1729,7 +1729,7 @@ You should also get your employer (if you work as a programmer) or school, if an
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399 — NOTICE
+github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — NOTICE
 ========================================================================
 
 SparkRoute

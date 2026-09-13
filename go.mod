@@ -4,7 +4,7 @@ go 1.25.14
 
 require (
 	github.com/scitrera/aether/sdk/go v0.2.3
-	github.com/sparksq/sparkroute v0.0.3-0.20260913184231-50d267f5f399
+	github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6
 )
 
 require (

@@ -1,13 +1,14 @@
 # Updating the public upstream dependency
 
 The upstream revision and normal Go module version are pinned in
-`upstream-source.json` and `go.mod`. The initial upstream commit is prepared on a
-local branch and is not yet published. Standard Go vendoring makes this repository
-buildable before either repository is published; builds do not resolve local
-source directories or private repositories.
+`upstream-source.json` and `go.mod`. The PostgreSQL base was merged through
+[upstream PR #1](https://github.com/sparksq/sparkroute/pull/1), and the current pin
+has been resolved through the public Go module proxy with checksum verification.
+Standard Go vendoring supports independent offline builds; release builds do not
+resolve local source directories or private repositories. This distribution's
+own repository and images still await publication. Build/test tooling does not
+publish anything.
 
-Publish the upstream base commit before expecting fresh public module-proxy
-resolution of that version. No publication is performed by build/test tooling.
 For a later public upstream update:
 
 1. Select and review the upstream public revision/version.

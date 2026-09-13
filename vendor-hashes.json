@@ -515,11 +515,11 @@
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/migrations/012_pii_conversation_mappings.sql": "63cbb5977d1afec2fe4f3ab1d9bb382c088022522ae2ebb2aa0956e8822772dd",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/migrations/timescaledb/001_extension.sql": "b5d8d031970cedb543a0b9df4a0d7e7e928a8803e286254fcbeb321741fc9afa",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/migrations/timescaledb/002_hypertables.sql": "363437f78fadf9b93dde1af2723b94bdfc0d23f30156b1fb4d23050c9dde9d53",
-  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/pii_mappings.go": "18b02cdef18ea187e04fa16e8516aa0c24b6e420628006e85d0f02fec34b4122",
+  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/pii_mappings.go": "59da5eb39d213b7f3ce61aca63545903723da553c76e3ca7e9a4b92e291d139c",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/promptcache.go": "40d68f6c70cf2ac3ffe065838a8acbf938305005b6c812d077bd8b5762df53f3",
-  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/query.go": "f2312c436eefbe088d451e31854699fd54dc22cef41709ddb161dd4e2449f1f9",
+  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/query.go": "27313354eb9ceb0ad9e6c21ba9b18e39ec1b6f0ae27dcc1aae5367e8e0cef75d",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/savedtrace.go": "03b09e04a4796ece3c5ae109b5d7d3c848808796fdb9c50d93e06b0cf5ce1dc1",
-  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/store.go": "2c0e520f96ad59a4c4ea9650cde5a5ae5ff923fd6f9c123eb185de9aa17deeba",
+  "vendor/github.com/sparksq/sparkroute/pkg/ledger/postgres/store.go": "91731883e2ebcc23f5ac361181a4c7990fef4893b537ec85ad2d17149ffcf690",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/query.go": "abfa16270cc368f02fc4a179dfbcbc52edbcaed94683a07cf324671d10fb2e44",
   "vendor/github.com/sparksq/sparkroute/pkg/ledger/types.go": "a57c17945f00b6b6e9e894cf6c7d2f893d0ad8e77477b4864e290470a559f81d",
   "vendor/github.com/sparksq/sparkroute/pkg/lifecycle/config.go": "26d6b47087f9c31c28c142b6f2e8e8d5b89f4f9ec75fde3fec5cfa1028910be6",
@@ -564,7 +564,7 @@
   "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/capture_sessions.go": "50612f7add98761032a88b2f46f09dfb8bba20d7d405eb0b48885acbebd5281b",
   "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/migrations/001_saved_traces.sql": "0be3b1ad7d1a4ba49b14a49be5852746ae2e4a60988287f61be258e775dc8bf5",
   "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/migrations/002_trace_datasets.sql": "77fc51ceb7f7159eb86c329dc01586cac49be6e8fe490e8d88e947c73318d11e",
-  "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/savedtrace.go": "5cbb9426f086a457bdf0b4a45d8b009ed82ac5f479237fdb9e17faff87690400",
+  "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/savedtrace.go": "ebbd70127366183625fb6f23f04cd36a14dae819c8317e0c9f34f8ea23dc2505",
   "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/postgres/store.go": "fe7716c42b6ba3f34f496b28b118700383af4e257d4467e122deb971174a7368",
   "vendor/github.com/sparksq/sparkroute/pkg/savedtrace/trace.go": "861403d7ae79208cffe6441413b4c68a0e17caa457cfc7275ffd7d3049d7cc52",
   "vendor/github.com/sparksq/sparkroute/pkg/telemetry/conventions.go": "b2139826809dadc067f9a49c001a9c353c8a370a8fe423bfa564d6387fafd296",
@@ -3013,5 +3013,5 @@
   "vendor/modernc.org/sqlite/vtab.go": "fdcb036e53778bccd7dbadfb7f443175909f91f3ef6cb53b6e64b3be358cccdb",
   "vendor/modernc.org/sqlite/vtab/doc.go": "303dc06e7c4994da4e2b5ecfac7a374aad0ed5516056347a29a7e5c8e7160320",
   "vendor/modernc.org/sqlite/vtab/vtab.go": "924cce8cc3dc04e04308946f7f4fdc013a7f27d288007c4f88d2c393eb91789c",
-  "vendor/modules.txt": "9b09dc433a9145ffa01719ce259ccfcf0da823cca0fc1c5ea976b4c6c00dcdf6"
+  "vendor/modules.txt": "8578c7ed1ffec56ec1f03134209c0939ffb819706796f84a416d211318008095"
 }

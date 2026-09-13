@@ -19,9 +19,9 @@ docker run --rm --network none platform-sparkroute:dev --version
 ```
 
 `vendor/` is generated dependency source, including the exact upstream revision
-recorded in `upstream-source.json`. This supports independent builds while the
-upstream base commit and this repository await publication. Keep upstream engine
-changes in its owning repository and regenerate vendoring; do not edit engine
+recorded in `upstream-source.json`. This supports independent offline builds from the
+published upstream base. This distribution repository still awaits publication.
+Keep upstream engine changes in its owning repository and regenerate vendoring; do not edit engine
 files here. See [dependency updates](docs/dependency-updates.md).
 
 ## Runtime and installation
