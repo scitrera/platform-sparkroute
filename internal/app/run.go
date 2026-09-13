@@ -13,6 +13,7 @@ import (
 	"log/slog"
 	"net/http"
 	"os"
+	"runtime/debug"
 	"time"
 
 	"github.com/scitrera/platform-sparkroute/pkg/callerauth"
@@ -59,7 +60,15 @@ func run(ctx context.Context, args []string, stdout io.Writer, logger *slog.Logg
 		return err
 	}
 	if o.Version {
-		_, err = fmt.Fprintf(stdout, "platform-sparkroute %s (%s); upstream %s (%s)\n", Version, Commit, upstreamversion.Version, upstreamversion.Commit)
+		upstreamVersion := upstreamversion.Version
+		if info, ok := debug.ReadBuildInfo(); ok {
+			for _, dependency := range info.Deps {
+				if dependency.Path == "github.com/sparksq/sparkroute" {
+					upstreamVersion = dependency.Version
+				}
+			}
+		}
+		_, err = fmt.Fprintf(stdout, "platform-sparkroute %s (%s); upstream %s (%s)\n", Version, Commit, upstreamVersion, upstreamversion.Commit)
 		return err
 	}
 	document, revision, err := (configfile.Source{Path: o.Config}).Load(ctx)
