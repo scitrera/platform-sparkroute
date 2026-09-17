@@ -3016,5 +3016,5 @@
   "vendor/modernc.org/sqlite/vtab.go": "fdcb036e53778bccd7dbadfb7f443175909f91f3ef6cb53b6e64b3be358cccdb",
   "vendor/modernc.org/sqlite/vtab/doc.go": "303dc06e7c4994da4e2b5ecfac7a374aad0ed5516056347a29a7e5c8e7160320",
   "vendor/modernc.org/sqlite/vtab/vtab.go": "924cce8cc3dc04e04308946f7f4fdc013a7f27d288007c4f88d2c393eb91789c",
-  "vendor/modules.txt": "37da1b3e6fd9fdae937de7bbe2e6a3fde66322a62a6746f69c1f1311be233025"
+  "vendor/modules.txt": "6dafdbfb37c33fcfde6cf2f80fc145426bde18658b909cd81b58ac504dd767d3"
 }
