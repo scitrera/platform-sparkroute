@@ -1475,7 +1475,7 @@ Licensed under the Apache License, Version 2.0. See the LICENSE file.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — COPYRIGHT
+github.com/sparksq/sparkroute v0.0.3-0.20260917005625-38d5d668df40 — COPYRIGHT
 ========================================================================
 
 SparkRoute
@@ -1488,7 +1488,7 @@ upstream work.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — LICENSE
+github.com/sparksq/sparkroute v0.0.3-0.20260917005625-38d5d668df40 — LICENSE
 ========================================================================
 
 GNU AFFERO GENERAL PUBLIC LICENSE
@@ -1729,7 +1729,7 @@ You should also get your employer (if you work as a programmer) or school, if an
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6 — NOTICE
+github.com/sparksq/sparkroute v0.0.3-0.20260917005625-38d5d668df40 — NOTICE
 ========================================================================
 
 SparkRoute
@@ -4764,14 +4764,14 @@ google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa —
 
 
 ========================================================================
-google.golang.org/grpc v1.82.1 — AUTHORS
+google.golang.org/grpc v1.83.1 — AUTHORS
 ========================================================================
 
 Google Inc.
 
 
 ========================================================================
-google.golang.org/grpc v1.82.1 — LICENSE
+google.golang.org/grpc v1.83.1 — LICENSE
 ========================================================================
 
 
@@ -4979,7 +4979,7 @@ google.golang.org/grpc v1.82.1 — LICENSE
 
 
 ========================================================================
-google.golang.org/grpc v1.82.1 — NOTICE.txt
+google.golang.org/grpc v1.83.1 — NOTICE.txt
 ========================================================================
 
 Copyright 2014 gRPC authors.

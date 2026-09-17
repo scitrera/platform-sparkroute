@@ -208,7 +208,7 @@
           "sha256": "a2e66baf1b6fe5e9bdf1e92894961d2f665b55d5323a9c5f8a7e411da6e942e1"
         }
       ],
-      "version": "v0.0.3-0.20260913194441-410890808ca6"
+      "version": "v0.0.3-0.20260917005625-38d5d668df40"
     },
     {
       "name": "go.opentelemetry.io/auto/sdk",
@@ -416,7 +416,7 @@
           "sha256": "693ff28ec216d5112ac1bbfe64ef539005867d1c7bd427b57d579683293b947f"
         }
       ],
-      "version": "v1.82.1"
+      "version": "v1.83.1"
     },
     {
       "name": "google.golang.org/protobuf",

@@ -78,7 +78,7 @@ github.com/scitrera/go-llm/client
 github.com/scitrera/go-llm/protocol
 github.com/scitrera/go-llm/protocol/codec
 github.com/scitrera/go-llm/provider/openai
-# github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6
+# github.com/sparksq/sparkroute v0.0.3-0.20260917005625-38d5d668df40
 ## explicit; go 1.25.14
 github.com/sparksq/sparkroute/internal/privatepath
 github.com/sparksq/sparkroute/pkg/clientcredentials
@@ -238,7 +238,7 @@ google.golang.org/genproto/googleapis/api/httpbody
 # google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa
 ## explicit; go 1.25.0
 google.golang.org/genproto/googleapis/rpc/status
-# google.golang.org/grpc v1.82.1
+# google.golang.org/grpc v1.83.1
 ## explicit; go 1.25.0
 google.golang.org/grpc
 google.golang.org/grpc/attributes

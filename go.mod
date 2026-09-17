@@ -4,7 +4,7 @@ go 1.25.14
 
 require (
 	github.com/scitrera/aether/sdk/go v0.2.3
-	github.com/sparksq/sparkroute v0.0.3-0.20260913194441-410890808ca6
+	github.com/sparksq/sparkroute v0.0.3-0.20260917005625-38d5d668df40
 )
 
 require (
@@ -43,7 +43,7 @@ require (
 	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
-	google.golang.org/grpc v1.82.1 // indirect
+	google.golang.org/grpc v1.83.1 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 	modernc.org/libc v1.70.0 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
