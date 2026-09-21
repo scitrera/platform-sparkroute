@@ -3,8 +3,9 @@
 The upstream revision and normal Go module version are pinned in
 `upstream-source.json` and `go.mod`. The PostgreSQL base was merged through
 [upstream PR #1](https://github.com/sparksq/sparkroute/pull/1). The current upstream
-main pin also handles authenticated Modal HTTPS result continuations without
-replaying inference. It has been resolved through the public Go module proxy
+main pin handles authenticated HTTPS result continuations across providers and
+protocols without replaying inference. Modal behavior remains enabled by default;
+other providers can opt in through their continuation configuration. It has been resolved through the public Go module proxy
 with checksum verification.
 Standard Go vendoring supports independent offline builds; release builds do not
 resolve local source directories or private repositories. This distribution's
