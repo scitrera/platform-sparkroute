@@ -16,11 +16,14 @@ import (
 )
 
 const (
+	// Platform work-profile identity; core persists arbitrary trusted attributes.
+	AttributeAgent           = "sparkroute.agent"
 	maxAttributionValueBytes = 1024
 	maxAttributionTotalBytes = 8 << 10
 )
 
 var requestScopedAttribution = []string{
+	"agent",
 	"user",
 	"source",
 	"workspace",
@@ -32,6 +35,7 @@ var requestScopedAttribution = []string{
 }
 
 var attributeNames = map[string]string{
+	"agent":                AttributeAgent,
 	"tenant":               identity.AttributeTenant,
 	"user":                 identity.AttributeUser,
 	"source":               identity.AttributeSource,
@@ -44,6 +48,7 @@ var attributeNames = map[string]string{
 }
 
 var canonicalHeaders = map[string]string{
+	AttributeAgent:                       "X-SparkRoute-Agent",
 	identity.AttributeTenant:             "X-SparkRoute-Tenant",
 	identity.AttributeUser:               "X-SparkRoute-User",
 	identity.AttributeSource:             "X-SparkRoute-Source",

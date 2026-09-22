@@ -55,3 +55,13 @@ multiple replicas and activation fencing require separate qualification.
 `--config-check` validates configuration and static caller material without
 opening/migrating PostgreSQL or serving traffic. It does not prove live Aether,
 provider or database availability. Installed integration tests cover those paths.
+
+## Usage attribution
+
+The platform caller policy accepts an optional agent/work-profile identifier via
+X-SparkRoute-Agent and stores it as sparkroute.agent. Service principals must
+explicitly list agent in allowed_attribution, or bind it in fixed_attribution.
+It is separate from source (the calling service) and tenant (authenticated).
+A conflicting fixed value is denied. Canonical attribution is retained in the
+ledger and is not forwarded to model providers. Customer source and documents
+are never required to set these identifiers.

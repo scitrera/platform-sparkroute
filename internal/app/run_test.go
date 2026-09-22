@@ -43,7 +43,7 @@ func testCallers(token string) callerauth.Config {
 	sum := sha256.Sum256([]byte(token))
 	return callerauth.Config{Version: 1, Clients: []callerauth.ClientConfig{{
 		ID: "sahara-alpha", Tenant: "alpha", TokenSHA256: hex.EncodeToString(sum[:]),
-		AllowedAttribution: []string{"user", "workspace", "thread_id", "task_id"},
+		AllowedAttribution: []string{"user", "workspace", "thread_id", "task_id", "agent"},
 		FixedAttribution:   map[string]string{"source": "sahara"},
 	}}}
 }
@@ -230,6 +230,9 @@ func (s *recordingLedger) Record(r ledger.Record) {
 
 func TestNativeCatalogSeparatesTenantsThroughStreamingGateway(t *testing.T) {
 	upstream := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Header.Get("X-SparkRoute-Agent") != "" || r.Header.Get("X-SparkRoute-Workspace") != "" {
+			t.Error("private caller attribution leaked to provider")
+		}
 		var request struct {
 			Model string `json:"model"`
 		}
@@ -270,6 +273,9 @@ func TestNativeCatalogSeparatesTenantsThroughStreamingGateway(t *testing.T) {
 		req := httptest.NewRequest(http.MethodPost, "/v1/chat/completions", strings.NewReader(`{"model":"shared-model","stream":true,"stream_options":{"include_usage":true},"messages":[{"role":"user","content":"hello"}]}`))
 		req.Header.Set("Content-Type", "application/json")
 		req.Header.Set("Authorization", "Bearer synthetic-"+tenant+"-token")
+		req.Header.Set("X-SparkRoute-Agent", "review-"+tenant)
+		req.Header.Set("X-SparkRoute-Workspace", "workspace-"+tenant)
+		req.Header.Set("X-SparkRoute-User", "user-"+tenant)
 		response := httptest.NewRecorder()
 		plane.Handler.ServeHTTP(response, req)
 		if response.Code != 200 || !strings.Contains(response.Body.String(), "provider-"+tenant) || !strings.Contains(response.Body.String(), "[DONE]") {
@@ -289,6 +295,12 @@ func TestNativeCatalogSeparatesTenantsThroughStreamingGateway(t *testing.T) {
 		}
 		if r.Request.Attribution[identity.AttributeSource] != "sahara" {
 			t.Error("fixed attribution missing")
+		}
+		if r.Request.RequestedModel != "shared-model" ||
+			r.Request.Attribution[callerauth.AttributeAgent] != "review-"+r.Request.TenantID ||
+			r.Request.Attribution[identity.AttributeWorkspace] != "workspace-"+r.Request.TenantID ||
+			r.Request.Attribution[identity.AttributeUser] != "user-"+r.Request.TenantID {
+			t.Errorf("alias or per-request attribution lost in ledger: %#v", r.Request)
 		}
 		if r.Request.Usage.TotalTokens == nil || *r.Request.Usage.TotalTokens != 14 {
 			t.Errorf("incorrect token usage: %#v", r.Request.Usage)

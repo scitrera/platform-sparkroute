@@ -33,6 +33,7 @@ type HeaderPolicy struct {
 // DefaultHeaderPolicy accepts the native SparkRoute attribution headers.
 func DefaultHeaderPolicy() HeaderPolicy {
 	policy, err := buildHeaderPolicy(map[string][]string{
+		AttributeAgent:                       {"X-SparkRoute-Agent"},
 		identity.AttributeTenant:             {"X-SparkRoute-Tenant"},
 		identity.AttributeUser:               {"X-SparkRoute-User"},
 		identity.AttributeSource:             {"X-SparkRoute-Source"},

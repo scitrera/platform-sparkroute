@@ -634,3 +634,30 @@ func assertBearerRejected(
 }
 
 var _ credentials.Source = (*mutableCredentialSource)(nil)
+
+func TestAgentAttributionRequiresExplicitPermissionAndKeepsSourceSeparate(t *testing.T) {
+	t.Parallel()
+	req := httptest.NewRequest(http.MethodPost, "/v1/chat/completions", nil)
+	req.Header.Set("X-SparkRoute-Agent", "document-review")
+	principal := identity.Principal{Tenant: "example", FixedAttribution: map[string]string{identity.AttributeSource: "sahara"}}
+	policy := AttributionPolicy{}
+	if _, err := policy.Resolve(context.Background(), req, principal); err == nil {
+		t.Fatal("agent assertion accepted without permission")
+	}
+	principal.AllowedAttribution = []string{"agent"}
+	got, err := policy.Resolve(context.Background(), req, principal)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got[AttributeAgent] != "document-review" || got[identity.AttributeSource] != "sahara" {
+		t.Fatalf("lost agent/source distinction: %v", got)
+	}
+	sanitizeHeaders(req.Header, got, HeaderPolicy{})
+	if req.Header.Get("X-SparkRoute-Agent") != "document-review" {
+		t.Fatal("validated agent missing from canonical headers")
+	}
+	principal.FixedAttribution[AttributeAgent] = "other-review"
+	if _, err := policy.Resolve(context.Background(), req, principal); err == nil {
+		t.Fatal("fixed agent attribution could be overridden")
+	}
+}
