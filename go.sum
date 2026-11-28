@@ -52,6 +52,8 @@ github.com/scitrera/go-llm v0.3.0 h1:3PKrYFpVDyVAeP7OP2a1XM0F3/BNMiLs+2/8yeHwSAM
 github.com/scitrera/go-llm v0.3.0/go.mod h1:uZ+72GOxllpfYA2wWi/mZQZ/QyASuWBbE4uAnoYw0tI=
 github.com/sparksq/sparkroute v0.0.3-0.20260917045022-96f3d7e82db0 h1:8wfc6SnmqQUqqL4EKa3DzgOoQQsI+yC8AiyWnabrX2w=
 github.com/sparksq/sparkroute v0.0.3-0.20260917045022-96f3d7e82db0/go.mod h1:tHc64w1fg+NL2S8BHf11rUvJXLM4T6AMi38Sk6f1glc=
+github.com/sparksq/sparkroute v0.0.3-0.20261128002422-93ed2a0d43a0 h1:3MwmSDlbKYq3ZhcTQiwZeu1LcBsqY3Y/T1qzEGWyrJw=
+github.com/sparksq/sparkroute v0.0.3-0.20261128002422-93ed2a0d43a0/go.mod h1:tHc64w1fg+NL2S8BHf11rUvJXLM4T6AMi38Sk6f1glc=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/testify v1.3.0/go.mod h1:M5WIy9Dh21IEIfnGCwXGc5bZfKNJtfHm1UVUgZn+9EI=
 github.com/stretchr/testify v1.7.0/go.mod h1:6Fq8oRcR53rry900zMqJjRRixrwX3KX962/h/Wwjteg=

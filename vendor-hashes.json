@@ -457,7 +457,7 @@
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/chat_anthropic_translation.go": "ed05e99a78356688b2a0f3c296c67c1de548825bec87ae56536a984b2fc47748",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/chat_bedrock_translation.go": "2126aedf1e7cfe31ddd76ccfc8520115add1b1c88a8dd446f023db55d7a1e68f",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/chat_gemini_translation.go": "965a7eb55c2d49b0d4b440d0b0034c2e0216388abd98ec10d99f72f66a71e286",
-  "vendor/github.com/sparksq/sparkroute/pkg/gateway/chatcompletions.go": "2a1f87040cd5d4908a62fc98a8308dc1da9b0fb404ede0b198cff217f9f5fa25",
+  "vendor/github.com/sparksq/sparkroute/pkg/gateway/chatcompletions.go": "a62c4cee0bb1d1ac844a92534260c48a8db1e5c4da6b28c0ba9fb73846d2a057",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/conversations.go": "2e8273ae3fc0813b1bc81646082a41c36ed2304c30b6f7001d0caaf5ee51f62a",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/data.go": "6218b3509625668c5cc1bf0b6d8bf4a1ef144e5500835b73b932caccd581ccbd",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/embeddings.go": "839b74bbcaf4670db806d7d144287892e3b5bc72f4a8dc476ae25991dbb08cd3",
@@ -494,7 +494,7 @@
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/subscription.go": "1cf4816a9caa0a61f15baf539c8b07c0cb4150e9935dbee3981475d9a08f1dab",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/surfaces.go": "ad3ae69f0fab418f9577c0ee60f401ab66ecacae28ac67be06ddc57ad51769b2",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/upstream.go": "fb360cd843e20144b641399ef797f44b077635cea8d340930427fd2724856ca2",
-  "vendor/github.com/sparksq/sparkroute/pkg/gateway/upstream_continuation.go": "1c7720f2c2e7cf1b4ff1942de986a4efd35752ffd1b1aa8edd7613fbbf924c8a",
+  "vendor/github.com/sparksq/sparkroute/pkg/gateway/upstream_continuation.go": "8bfe779769ca813cf0325f0052056aaf33d1ca664acdc5e7dce9c9db02c36a63",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/upstream_transport.go": "4dd269be754aebf629004014e510b8daa4a0966a09d9b0ca074cfafe28bdf600",
   "vendor/github.com/sparksq/sparkroute/pkg/gateway/usage.go": "63b6b338ab7b0507290da1fb5a2a30b0c05fb238022d4af03cfbcc5a479945d1",
   "vendor/github.com/sparksq/sparkroute/pkg/headers/headers.go": "a676adb7ce5bc0d22097a5a4309ab056c8a74c5c393c4631f75505ba89b0d981",
@@ -3017,5 +3017,5 @@
   "vendor/modernc.org/sqlite/vtab.go": "fdcb036e53778bccd7dbadfb7f443175909f91f3ef6cb53b6e64b3be358cccdb",
   "vendor/modernc.org/sqlite/vtab/doc.go": "303dc06e7c4994da4e2b5ecfac7a374aad0ed5516056347a29a7e5c8e7160320",
   "vendor/modernc.org/sqlite/vtab/vtab.go": "924cce8cc3dc04e04308946f7f4fdc013a7f27d288007c4f88d2c393eb91789c",
-  "vendor/modules.txt": "f9d1059a3c9901b204d6f4ca9d0d078dd19229ff5c91ace4ce3d13e833cce566"
+  "vendor/modules.txt": "d85867b0cf310772a52ce43ac2ccb98ac5cad1e83ea257302f1d17a6f4d55e2a"
 }

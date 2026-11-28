@@ -1,16 +1,20 @@
 # Updating the public upstream dependency
 
-The upstream revision and normal Go module version are pinned in
-`upstream-source.json` and `go.mod`. The PostgreSQL base was merged through
-[upstream PR #1](https://github.com/sparksq/sparkroute/pull/1). The current upstream
-main pin handles authenticated HTTPS result continuations across providers and
-protocols without replaying inference. Modal behavior remains enabled by default;
-other providers can opt in through their continuation configuration. It has been resolved through the public Go module proxy
-with checksum verification.
-Standard Go vendoring supports independent offline builds; release builds do not
-resolve local source directories or private repositories. This distribution's
-own repository and images still await publication. Build/test tooling does not
-publish anything.
+The upstream revision and Go module version are pinned in `upstream-source.json`
+and `go.mod`. The current local candidate backports safe continuation HTTP-error
+reporting onto the previously published `96f3d7e82db0` base. It does not pull in
+other later gateway changes. This backport is **unpublished**: its module archive
+was resolved from an operator-created file proxy, with its actual checksum in
+`go.sum`. The generated vendor tree supplies the complete build input offline.
+A clean non-vendored build cannot fetch this candidate from the public module
+proxy until its upstream commit is published. No Git publication is implied.
+
+Release/Docker builds use `GOWORK=off` and `-mod=vendor`; vendored hashes and
+source provenance record the exact local candidate. The source archive included
+in the image retains these inputs. Before publishing a public consumer update,
+publish the backport (or select a published equivalent), resolve it through the
+public module proxy with checksum verification, then regenerate the release
+inputs below. Build/test tooling does not publish anything.
 
 For a later public upstream update:
 

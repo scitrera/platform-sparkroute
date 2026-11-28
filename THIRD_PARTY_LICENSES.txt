@@ -5,7 +5,7 @@ file digests are recorded in third-party-manifest.json.
 
 
 ========================================================================
-Go go1.26.8 — LICENSE
+Go go1.25.14 — LICENSE
 ========================================================================
 
 Copyright 2009 The Go Authors.
@@ -38,7 +38,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-Go go1.26.8 — PATENTS
+Go go1.25.14 — PATENTS
 ========================================================================
 
 Additional IP Rights Grant (Patents)
@@ -1475,7 +1475,7 @@ Licensed under the Apache License, Version 2.0. See the LICENSE file.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260917045022-96f3d7e82db0 — COPYRIGHT
+github.com/sparksq/sparkroute v0.0.3-0.20261128002422-93ed2a0d43a0 — COPYRIGHT
 ========================================================================
 
 SparkRoute
@@ -1488,7 +1488,7 @@ upstream work.
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260917045022-96f3d7e82db0 — LICENSE
+github.com/sparksq/sparkroute v0.0.3-0.20261128002422-93ed2a0d43a0 — LICENSE
 ========================================================================
 
 GNU AFFERO GENERAL PUBLIC LICENSE
@@ -1729,7 +1729,7 @@ You should also get your employer (if you work as a programmer) or school, if an
 
 
 ========================================================================
-github.com/sparksq/sparkroute v0.0.3-0.20260917045022-96f3d7e82db0 — NOTICE
+github.com/sparksq/sparkroute v0.0.3-0.20261128002422-93ed2a0d43a0 — NOTICE
 ========================================================================
 
 SparkRoute

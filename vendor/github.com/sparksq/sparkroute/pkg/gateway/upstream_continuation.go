@@ -19,6 +19,18 @@ const maxUpstreamContinuations = 8
 // Retrieval failure must never cause routing to resubmit the inference.
 var errUpstreamContinuation = errors.New("upstream result continuation failed")
 
+// Preserve the response status without exposing the continuation URL or body.
+// A rejected result is different from failure to reach the result endpoint, but
+// neither may replay an already accepted inference POST.
+type upstreamContinuationHTTPError struct {
+	statusCode int
+}
+
+func (e *upstreamContinuationHTTPError) Error() string {
+	return "upstream continuation returned an HTTP error"
+}
+func (e *upstreamContinuationHTTPError) Unwrap() error { return errUpstreamContinuation }
+
 func continuationEnabled(request *http.Request, provider config.Provider) bool {
 	switch provider.Continuations {
 	case config.ContinuationsSameOrigin303:
@@ -68,7 +80,7 @@ func (h *chatCompletionsHandler) followUpstreamContinuation(original *http.Reque
 	}
 	if response.StatusCode < http.StatusOK || response.StatusCode >= http.StatusMultipleChoices {
 		_ = response.Body.Close()
-		return nil, errUpstreamContinuation
+		return nil, &upstreamContinuationHTTPError{statusCode: response.StatusCode}
 	}
 	return response, nil
 }

@@ -12,7 +12,7 @@
           "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
         }
       ],
-      "version": "go1.26.8"
+      "version": "go1.25.14"
     },
     {
       "name": "github.com/bradenaw/juniper",
@@ -208,7 +208,7 @@
           "sha256": "a2e66baf1b6fe5e9bdf1e92894961d2f665b55d5323a9c5f8a7e411da6e942e1"
         }
       ],
-      "version": "v0.0.3-0.20260917045022-96f3d7e82db0"
+      "version": "v0.0.3-0.20261128002422-93ed2a0d43a0"
     },
     {
       "name": "go.opentelemetry.io/auto/sdk",

@@ -2059,12 +2059,27 @@ func (h *chatCompletionsHandler) ServeHTTP(w http.ResponseWriter, request *http.
 			}
 			failureClass := "upstream_transport_error"
 			canRetryAttempt := canRetry
+			upstreamStatus := 0
+			attemptOutcome := ledger.OutcomeTransportError
 			if errors.Is(err, errUpstreamContinuation) {
 				canRetryAttempt = false
 				failureClass = "upstream_continuation_error"
 				finalStatus = http.StatusBadGateway
 				finalCode = "upstream_continuation_failed"
 				finalMessage = "could not retrieve the accepted upstream request result"
+				var rejected *upstreamContinuationHTTPError
+				if errors.As(err, &rejected) {
+					upstreamStatus = rejected.statusCode
+					attemptOutcome = ledger.OutcomeUpstreamError
+					failureClass = fmt.Sprintf("upstream_continuation_http_%d", upstreamStatus)
+					finalMessage = fmt.Sprintf("the accepted upstream request returned HTTP %d", upstreamStatus)
+					// Upstream auth/rate-limit/server failures remain gateway errors.
+					// Only input rejection statuses are meaningful to the caller.
+					if upstreamStatus == http.StatusBadRequest || upstreamStatus == http.StatusRequestEntityTooLarge || upstreamStatus == http.StatusUnprocessableEntity {
+						finalStatus = upstreamStatus
+						finalCode = "upstream_request_rejected"
+					}
+				}
 			}
 			if overallTimedOut {
 				failureClass = "overall_timeout"
@@ -2095,8 +2110,8 @@ func (h *chatCompletionsHandler) ServeHTTP(w http.ResponseWriter, request *http.
 				attemptStarted,
 				nil,
 				selection,
-				0,
-				ledger.OutcomeTransportError,
+				upstreamStatus,
+				attemptOutcome,
 				failureClass,
 				willRetry,
 				"",

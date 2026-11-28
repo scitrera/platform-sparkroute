@@ -12,8 +12,8 @@ ARG VERSION=0.1.0-dev
 ARG COMMIT=development
 ARG TARGETOS=linux
 ARG TARGETARCH
-ARG UPSTREAM_VERSION=v0.0.3-0.20260917045022-96f3d7e82db0
-ARG UPSTREAM_COMMIT=96f3d7e82db00310ff8bdcf543d9a18beaaa7932
+ARG UPSTREAM_VERSION=v0.0.3-0.20261128002422-93ed2a0d43a0
+ARG UPSTREAM_COMMIT=93ed2a0d43a05d71034b75c2f47ad2ebe970ecd9
 ENV GOWORK=off GOPROXY=off GOSUMDB=off CGO_ENABLED=0
 RUN --mount=type=cache,target=/root/.cache/go-build --network=none GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -mod=vendor -trimpath -buildvcs=false \
     -ldflags="-s -w -buildid= -X github.com/scitrera/platform-sparkroute/internal/app.Version=${VERSION} -X github.com/scitrera/platform-sparkroute/internal/app.Commit=${COMMIT} -X github.com/sparksq/sparkroute/pkg/version.Version=${UPSTREAM_VERSION} -X github.com/sparksq/sparkroute/pkg/version.Commit=${UPSTREAM_COMMIT}" \
